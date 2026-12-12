@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research Reader</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <header>
+    <nav class="tabs" role="tablist">
+      <button data-view="page">Page</button>
+      <button data-view="trail">Trail</button>
+      <button data-view="queue">Queue <span class="count" id="queueCount"></span></button>
+      <button data-view="highlights">Highlights</button>
+      <button data-view="settings" title="Settings" aria-label="Settings">⚙</button>
+    </nav>
+  </header>
+  <main id="view"></main>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

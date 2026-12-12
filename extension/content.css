@@ -1,0 +1,30 @@
+rr-mark {
+  border-radius: 2px;
+  cursor: pointer;
+  color: inherit;
+  padding: 0;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+rr-mark[data-color="yellow"] { background: rgba(255, 212, 59, 0.5); }
+rr-mark[data-color="green"]  { background: rgba(81, 207, 102, 0.4); }
+rr-mark[data-color="blue"]   { background: rgba(77, 171, 247, 0.38); }
+rr-mark[data-color="pink"]   { background: rgba(247, 131, 172, 0.42); }
+rr-mark[data-color="purple"] { background: rgba(151, 117, 250, 0.38); }
+rr-mark.rr-has-note { border-bottom: 2px dotted currentColor; }
+rr-mark.rr-flash { animation: rr-flash 1.6s ease-out; }
+@keyframes rr-flash {
+  0%, 45% { outline: 3px solid #f59f00; outline-offset: 1px; }
+  100% { outline: 3px solid transparent; outline-offset: 1px; }
+}
+
+/* Reading-status badges next to links you have already opened */
+a[data-rr-status]::after {
+  display: inline-block;
+  margin-left: 0.2em;
+  font-size: 0.75em;
+  text-decoration: none;
+}
+a[data-rr-status="done"]::after    { content: "\2713"; color: #2f9e44; }
+a[data-rr-status="reading"]::after { content: "\25D0"; color: #e8590c; }
+a[data-rr-status="later"]::after   { content: "\23F2"; color: #1c7ed6; }
